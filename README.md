@@ -199,6 +199,7 @@ VITE_AI_API_KEY=
 VITE_APP_NAME=Crafter
 VITE_DONATION_BTC=       # Adresse Bitcoin (optionnel)
 VITE_DONATION_ETH=       # Adresse Ethereum ERC20 (optionnel)
+VITE_DONATION_XNO=       # Adresse Nano (XNO) (optionnel)
 VITE_SITE_URL=           # URL du site pour SEO (optionnel)
 VITE_INDEXABLE=          # Activer l'indexation SEO (optionnel)
 ```

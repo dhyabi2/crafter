@@ -83,6 +83,7 @@ Le projet utilise les variables d'environnement Vite (préfixe `VITE_`):
 - `VITE_APP_NAME` - Nom de l'application
 - `VITE_DONATION_BTC` - Adresse Bitcoin pour les dons (optionnel)
 - `VITE_DONATION_ETH` - Adresse Ethereum ERC20 pour les dons (optionnel)
+- `VITE_DONATION_XNO` - Adresse Nano (XNO) pour les dons (optionnel)
 - `VITE_SITE_URL` - URL du site pour SEO (optionnel)
 - `VITE_INDEXABLE` - Activer l'indexation SEO (optionnel)
 

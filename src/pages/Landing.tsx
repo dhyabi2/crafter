@@ -6,14 +6,16 @@ import {
   DonationModal,
   BitcoinIcon,
   EthereumIcon,
+  NanoIcon,
 } from '@/components/features/DonationModal';
 
 const BTC_ADDRESS = import.meta.env.VITE_DONATION_BTC;
 const ETH_ADDRESS = import.meta.env.VITE_DONATION_ETH;
+const XNO_ADDRESS = import.meta.env.VITE_DONATION_XNO;
 
 export function Landing() {
   const [isDonationModalOpen, setIsDonationModalOpen] = useState(false);
-  const hasDonationAddresses = BTC_ADDRESS || ETH_ADDRESS;
+  const hasDonationAddresses = BTC_ADDRESS || ETH_ADDRESS || XNO_ADDRESS;
 
   return (
     <>
@@ -200,6 +202,11 @@ export function Landing() {
                   {ETH_ADDRESS && (
                     <span className="transition-transform duration-500 group-hover:rotate-[360deg]">
                       <EthereumIcon />
+                    </span>
+                  )}
+                  {XNO_ADDRESS && (
+                    <span className="transition-transform duration-500 group-hover:rotate-[360deg]">
+                      <NanoIcon />
                     </span>
                   )}
                   <span>Soutenir</span>
